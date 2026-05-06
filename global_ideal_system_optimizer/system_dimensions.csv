@@ -1,0 +1,9 @@
+dimension,description,ideal_state,default_failure_mode
+Incentive alignment,Do actors benefit from coordinating?,Long-term cooperation is rewarded,Independent optimization dominates
+Verifiable trust,Can actors prove commitments and actions?,Transparent and auditable coordination,Goodwill collapses under uncertainty
+Shared reality,Do actors work from compatible facts?,Common data and shared signals,Narrative fragmentation
+Adaptation speed,Can institutions respond fast enough?,Fast reskilling and policy feedback,Slow systems lag behind fast technology
+Infrastructure resilience,Can physical systems absorb shocks?,Redundant and distributed infrastructure,Centralized fragility
+Reinforcement design,What behaviors get rewarded repeatedly?,Better patterns become easier and rewarded,Harmful loops persist
+Local-global balance,Can local needs align with global goals?,Flexible coordination across scales,Global plans fail locally
+Complexity management,Can interfaces between systems be governed?,System-of-systems coordination,Failures happen at interfaces
